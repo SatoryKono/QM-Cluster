@@ -1,0 +1,33 @@
+{
+  "encoding": "UTF-8",
+  "delimiter": ",",
+  "quotechar": "\"",
+  "main": [
+    "version",
+    "run_time",
+    "status",
+    "ligand_charge",
+    "model_charge",
+    "chain",
+    "remove_by_resname",
+    "replacement_type",
+    "model_name_after_repl",
+    "energy_complex_1_h",
+    "energy_complex_2_h",
+    "ddg_kcal_mol",
+    "activity_ratio"
+  ],
+  "shifts": [
+    "model_name",
+    "atom",
+    "residue",
+    "resid",
+    "shift"
+  ],
+  "array_separator": "|",
+  "null_field": "",
+  "outputs": [
+    "<stem>_main.csv",
+    "<stem>_shifts.csv"
+  ]
+}

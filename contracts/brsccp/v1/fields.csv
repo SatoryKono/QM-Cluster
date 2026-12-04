@@ -1,0 +1,19 @@
+﻿JSON;CSV;Тип;Смысл
+metadata.version;version;string;Версия BRSCCP, извлечённая из заголовка.
+metadata.run_time;run_time;string;Длительность в исходной строковой записи, без пересчёта.
+metadata.status;status;string;Первое найденное NORMAL TERMINATION или ERROR.
+parameters.ligand_charge;ligand_charge;integer;Заряд лиганда, со знаком.
+parameters.model_charge;model_charge;integer;Заряд модели, со знаком.
+parameters.chain;chain;list;Массив идентификаторов цепей в исходном порядке.
+parameters.remove_by_resname;remove_by_resname;list;Массив имён удаляемых остатков, порядок и повторы сохраняются.
+parameters.replacement_type;replacement_type;string;Текст замещения.
+parameters.model_name_after_repl;model_name_after_repl;string;Имя модели после замещения.
+thermodynamics.energy_complex_1_h;energy_complex_1_h;number;Энергия оптимизированного комплекса 1, Хартри.
+thermodynamics.energy_complex_2_h;energy_complex_2_h;number;Энергия оптимизированного комплекса 2, Хартри.
+thermodynamics.ddg_kcal_mol;ddg_kcal_mol;number;Относительная энергия, ккал/моль. Заявленная ориентация ΔG(лиганд 2) − ΔG(лиганд 1).
+thermodynamics.activity_ratio;activity_ratio;number;Напечатанное безразмерное exp(−ddG/RT). Не пересчитывается.
+shifts[].atom;atom;string!;Исходное обозначение атома.
+shifts[].residue;residue;string!;Исходное обозначение остатка.
+shifts[].resid;resid;integer!;Номер остатка.
+shifts[].shift;shift;number!;Напечатанное смещение в Å из подходящей строки предупреждения.
+parameters.model_name_after_repl;model_name;derived;Только во второй CSV. Повторяется для каждой строки, иначе пусто.
