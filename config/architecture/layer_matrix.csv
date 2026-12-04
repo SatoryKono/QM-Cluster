@@ -1,0 +1,6 @@
+﻿from;domain;application;infrastructure;composition;interfaces
+domain;1;0;0;0;0
+application;1;1;0;0;0
+infrastructure;1;0;1;0;0
+composition;1;1;1;1;0
+interfaces;1;1;0;1;1

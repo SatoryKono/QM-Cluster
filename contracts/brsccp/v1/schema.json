@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BRSCCP v1 reader contract",
+  "type": "object",
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Версия BRSCCP, извлечённая из заголовка."
+        },
+        "run_time": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Длительность в исходной строковой записи, без пересчёта."
+        },
+        "status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Первое найденное NORMAL TERMINATION или ERROR."
+        }
+      },
+      "required": [
+        "version",
+        "run_time",
+        "status"
+      ],
+      "additionalProperties": true
+    },
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "ligand_charge": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Заряд лиганда, со знаком."
+        },
+        "model_charge": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Заряд модели, со знаком."
+        },
+        "chain": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Массив идентификаторов цепей в исходном порядке."
+        },
+        "remove_by_resname": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Массив имён удаляемых остатков, порядок и повторы сохраняются."
+        },
+        "replacement_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Текст замещения."
+        },
+        "model_name_after_repl": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Имя модели после замещения."
+        }
+      },
+      "required": [
+        "ligand_charge",
+        "model_charge",
+        "chain",
+        "remove_by_resname",
+        "replacement_type",
+        "model_name_after_repl"
+      ],
+      "additionalProperties": true
+    },
+    "thermodynamics": {
+      "type": "object",
+      "properties": {
+        "energy_complex_1_h": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Энергия оптимизированного комплекса 1, Хартри."
+        },
+        "energy_complex_2_h": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Энергия оптимизированного комплекса 2, Хартри."
+        },
+        "ddg_kcal_mol": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Относительная энергия, ккал/моль. Заявленная ориентация ΔG(лиганд 2) − ΔG(лиганд 1)."
+        },
+        "activity_ratio": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Напечатанное безразмерное exp(−ddG/RT). Не пересчитывается."
+        }
+      },
+      "required": [
+        "energy_complex_1_h",
+        "energy_complex_2_h",
+        "ddg_kcal_mol",
+        "activity_ratio"
+      ],
+      "additionalProperties": true
+    },
+    "shifts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "atom": {
+            "type": "string",
+            "description": "Исходное обозначение атома."
+          },
+          "residue": {
+            "type": "string",
+            "description": "Исходное обозначение остатка."
+          },
+          "resid": {
+            "type": "integer",
+            "description": "Номер остатка."
+          },
+          "shift": {
+            "type": "number",
+            "description": "Напечатанное смещение в Å из подходящей строки предупреждения."
+          }
+        },
+        "required": [
+          "atom",
+          "residue",
+          "resid",
+          "shift"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "schema_version": {
+      "enum": [
+        "1",
+        "1.0"
+      ]
+    }
+  },
+  "required": [
+    "metadata",
+    "parameters",
+    "thermodynamics",
+    "shifts"
+  ],
+  "additionalProperties": true
+}
