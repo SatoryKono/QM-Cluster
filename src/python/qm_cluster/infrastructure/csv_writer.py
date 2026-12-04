@@ -3,8 +3,11 @@ from pathlib import Path
 from ..domain.models import LogData
 
 
-def export_csv(data: LogData, base_path: Path) -> None:
+def write_csv(data: LogData, base_path: Path) -> None:
     """Экспорт данных в связанные CSV-файлы."""
+    for items in (data.parameters.chain, data.parameters.remove_by_resname):
+        if any("|" in value for value in items):
+            raise ValueError("CSV v1: разделитель | внутри элемента списка")
     main_path = base_path.with_name(f"{base_path.stem}_main.csv")
     shifts_path = base_path.with_name(f"{base_path.stem}_shifts.csv")
 
