@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.Rcheck/
+*.Rcheck/
+.Rhistory
+renv/library/
+renv/staging/
+renv/cache/
+.Rproj.user/

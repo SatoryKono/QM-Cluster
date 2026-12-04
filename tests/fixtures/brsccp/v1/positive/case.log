@@ -1,0 +1,3 @@
+Relative binding energy, ddG (dG(ligand 2) - dG(ligand 1)): 2 kcal/mol
+Activity ratio, exp(-ddG/RT): 0.03
+WARNING CA @ GLY(7) has shift 1.5 > 1.0 A!
