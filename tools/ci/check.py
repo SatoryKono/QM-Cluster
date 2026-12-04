@@ -137,17 +137,24 @@ def run(job, folder):
     else:
         rscript, env = installed_r(folder, False)
         command([PYTHON, "-m", "pip", "install", "--no-deps", wheel(folder)])
+        failures = []
         for mode in ("json", "csv"):
-            command(
-                [
-                    PYTHON,
-                    ROOT / f"tests/integration/test_{mode}_exchange.py",
-                    PYTHON,
-                    rscript,
-                ],
-                folder,
-                env,
-            )
+            print(f"Testing {mode} exchange", flush=True)
+            try:
+                command(
+                    [
+                        PYTHON,
+                        ROOT / f"tests/integration/test_{mode}_exchange.py",
+                        PYTHON,
+                        rscript,
+                    ],
+                    folder,
+                    env,
+                )
+            except subprocess.CalledProcessError:
+                failures.append(mode)
+        if failures:
+            raise RuntimeError(f"Exchange failed: {failures}")
 
 
 if __name__ == "__main__":

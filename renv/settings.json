@@ -2,7 +2,9 @@
   "bioconductor.enabled": true,
   "bioconductor.version": null,
   "external.libraries": [],
-  "ignored.packages": [],
+  "ignored.packages": [
+    "qmclusterR"
+  ],
   "lockfile.sanitize": true,
   "package.dependency.fields": [
     "Imports",
@@ -13,7 +15,7 @@
   "ppm.ignored.urls": [],
   "r.version": null,
   "snapshot.dev": false,
-  "snapshot.type": "explicit",
+  "snapshot.type": "implicit",
   "use.cache": true,
   "vcs.ignore.cellar": true,
   "vcs.ignore.library": true,

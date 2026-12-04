@@ -15,9 +15,9 @@
 Текущий профиль: `python tests/compat/compatibility.py . compatibility.json`.
 
 Для R 4.5.3 открыть сессию из корня и выполнить `renv::restore(prompt = FALSE)`.
-Вложенный DESCRIPTION перечисляет рабочие и тестовые зависимости.
+Собственный qmclusterR собирается из клона отдельно, поэтому исключён из списка внешних зависимостей renv. Вложенный DESCRIPTION перечисляет рабочие и тестовые зависимости.
 При их изменении обновить корневой lock-файл командой
-`renv::snapshot(packages = unique(c("renv", renv::dependencies("src/R/qm_cluster", dev = TRUE)$Package)), prompt = FALSE)`.
+`renv::snapshot(prompt = FALSE)`.
 Собрать архив командой `R CMD build src/R/qm_cluster`. Проверить архив
 командой `R CMD check --no-manual <архив>` и установить `R CMD INSTALL <архив>`.
 Проверка установленного пакета из постороннего каталога:

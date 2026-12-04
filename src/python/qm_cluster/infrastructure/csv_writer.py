@@ -27,7 +27,7 @@ def write_csv(data: LogData, base_path: Path) -> None:
                 "model_name_after_repl",
                 "energy_complex_1_h",
                 "energy_complex_2_h",
-                "ddg_kcal_mol",
+                "ddg_incompatible",
                 "activity_ratio",
             ]
         )
