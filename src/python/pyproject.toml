@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,7 @@ name = "qm-cluster"
 version = "0.1.0"
 description = "BRSCCP log parser and v1 exchange files"
 requires-python = ">=3.10"
-license = {text = "MIT"}
+license = "MIT"
 dependencies = []
 
 [project.optional-dependencies]
