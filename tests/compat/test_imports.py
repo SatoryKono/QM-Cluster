@@ -29,3 +29,19 @@ class PublicImports(unittest.TestCase):
         a.parameters.chain.append("A")
         self.assertEqual(b.parameters.chain, [])
         self.assertEqual(module.BRSCCPParser.parse_array("'A', 'A'"), ["A", "A"])
+
+    def test_parser_and_in_memory_ports(self):
+        root = Path(__file__).resolve().parents[2]
+        import sys
+
+        sys.path.insert(0, str(root / "src/python"))
+        from qm_cluster.application.run import run
+        from qm_cluster.domain.parser import parse_text
+        from qm_cluster.interfaces.compat import BRSCCPParser
+
+        fixture = root / "tests/fixtures/brsccp/v1/negative/case.log"
+        text = fixture.read_text(encoding="utf-8")
+        self.assertEqual(parse_text(text), BRSCCPParser.parse_file(fixture))
+        results = []
+        run(fixture, True, False, lambda path: text, lambda *args: results.append(args))
+        self.assertEqual(results, [(parse_text(text), fixture, True, False)])
