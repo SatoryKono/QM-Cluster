@@ -11,7 +11,7 @@ Python;export_json;Действует;brsccp_parser.export_json;export_json(data
 Python;export_csv;Действует;brsccp_parser.export_csv;export_csv(data: LogData, base_path: Path) -> None;Сопровождающий Python;Записать две таблицы v1 с суффиксами _main.csv и _shifts.csv.
 Python;main;Действует;brsccp_parser.main;main() -> None;Сопровождающий Python;Считывает аргументы процесса. Сохранить имя и существующий запуск.
 CLI;brsccp_parser.py;Действует;python brsccp_parser.py;<log_file> [--json] [--csv];Сопровождающий Python;Требуется хотя бы один формат. Сохранить вызов из клона, в том числе по абсолютному пути из другого каталога.
-CLI;python -m qm_cluster;Целевой;python -m qm_cluster;<log_file> [--json] [--csv];Сопровождающий Python;После установки пакета форматы и имена выходов совместимы с запуском старого скрипта.
-R;read_brsccp_json;Целевой;qmclusterR::read_brsccp_json;read_brsccp_json(path);Сопровождающий R;Прочитать JSON v1, типизировать пропуски. Ошибка структуры или версии указывает причину.
-R;read_brsccp_csv;Целевой;qmclusterR::read_brsccp_csv;read_brsccp_csv(main_path, shifts_path);Сопровождающий R;Два файла одного запуска переводятся в то же представление, что JSON. Неоднозначности CSV описаны в v1.
-R;absolute_deviation;Целевой;qmclusterR::absolute_deviation;absolute_deviation(docked, reference);Сопровождающий R;Два числовых вектора одинаковой длины в одинаковых единицах. Поэлементное abs(docked − reference), NA сохраняется. Разная длина даёт ошибку.
+CLI;python -m qm_cluster;Действует;python -m qm_cluster;<log_file> [--json] [--csv];Сопровождающий Python;После установки пакета форматы и имена выходов совместимы с запуском старого скрипта.
+R;read_brsccp_json;Действует;qmclusterR::read_brsccp_json;read_brsccp_json(path);Сопровождающий R;Прочитать JSON v1, типизировать пропуски. Ошибка структуры или версии указывает причину.
+R;read_brsccp_csv;Действует;qmclusterR::read_brsccp_csv;read_brsccp_csv(main_path, shifts_path);Сопровождающий R;Два файла одного запуска переводятся в то же представление, что JSON. Неоднозначности CSV описаны в v1.
+R;absolute_deviation;Действует;qmclusterR::absolute_deviation;absolute_deviation(docked, reference);Сопровождающий R;Два числовых вектора одинаковой длины в одинаковых единицах. Поэлементное abs(docked − reference), NA сохраняется. Разная длина даёт ошибку.
