@@ -18,7 +18,7 @@ def export_json(data: LogData, output_path: Path) -> None:
         "thermodynamics": {
             "energy_complex_1_h": data.thermodynamics.energy_complex_1,
             "energy_complex_2_h": data.thermodynamics.energy_complex_2,
-            "ddg_incompatible": data.thermodynamics.ddg,
+            "ddg_kcal_mol": data.thermodynamics.ddg,
             "activity_ratio": data.thermodynamics.activity_ratio,
         },
     }

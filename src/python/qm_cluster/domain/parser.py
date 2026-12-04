@@ -126,8 +126,3 @@ def parse_text(content: str) -> LogData:
     if content.strip() and not recognized:
         raise ValueError("Нет распознанных полей лога BRSCCP")
     return data
-
-# Deliberate test on the PR branch to verify the architecture gate.
-from typing import TYPE_CHECKING
-if TYPE_CHECKING:
-    from ..infrastructure import json_writer
