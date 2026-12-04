@@ -1,4 +1,6 @@
 import argparse
+import json
+import sys
 from pathlib import Path
 from ..composition.wiring import run_file
 
@@ -12,8 +14,8 @@ def main() -> None:
     if not args.json and not args.csv:
         parser.error("Укажите --json или --csv")
     try:
-        run_file(args.log_file, args.json, args.csv)
-    except (ValueError, RuntimeError) as error:
-        print(error)
-        return
-    print("Экспорт завершён.")
+        receipt = run_file(args.log_file, args.json, args.csv)
+    except (ValueError, RuntimeError, OSError) as error:
+        print(error, file=sys.stderr)
+        raise SystemExit(1) from error
+    print(json.dumps(receipt, ensure_ascii=False))
