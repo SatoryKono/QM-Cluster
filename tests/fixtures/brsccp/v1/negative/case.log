@@ -1,0 +1,15 @@
+brsccp version 2.1 from 1.0
+ligand_charge = -1
+model_charge = 0
+chain = ['A','B']
+remove_by_resname = ['Cl',
+'HOH']
+replacement_type = 'A,B'
+model_name_after_repl = 'Модель,1'
+WARNING CA @ GLY(12) has shift 1.25 > 1.0 A!
+WARNING C2' @ MGQ(13) has shift 1.75 > 1.0 A!
+Energy of complex 1 after optimization: -10.5 h
+Energy of complex 2 after optimization: -11.0 h
+Relative binding energy, ddG (dG(ligand 2) - dG(ligand 1)): -2 kcal/mol
+NORMAL TERMINATION
+TOTAL RUN TIME: 0:01:02.3

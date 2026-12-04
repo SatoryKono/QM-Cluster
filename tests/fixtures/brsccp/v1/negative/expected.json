@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "version": "2.1",
+    "run_time": "0:01:02.3",
+    "status": "NORMAL TERMINATION"
+  },
+  "parameters": {
+    "ligand_charge": -1,
+    "model_charge": 0,
+    "chain": [
+      "A",
+      "B"
+    ],
+    "remove_by_resname": [
+      "Cl",
+      "HOH"
+    ],
+    "replacement_type": "A,B",
+    "model_name_after_repl": "Модель,1"
+  },
+  "shifts": [
+    {
+      "atom": "CA",
+      "residue": "GLY",
+      "resid": 12,
+      "shift": 1.25
+    },
+    {
+      "atom": "C2'",
+      "residue": "MGQ",
+      "resid": 13,
+      "shift": 1.75
+    }
+  ],
+  "thermodynamics": {
+    "energy_complex_1_h": -10.5,
+    "energy_complex_2_h": -11.0,
+    "ddg_kcal_mol": -2.0,
+    "activity_ratio": null
+  }
+}

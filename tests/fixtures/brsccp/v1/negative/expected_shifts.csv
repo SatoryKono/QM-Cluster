@@ -1,0 +1,3 @@
+model_name,atom,residue,resid,shift
+"Модель,1",CA,GLY,12,1.25
+"Модель,1",C2',MGQ,13,1.75

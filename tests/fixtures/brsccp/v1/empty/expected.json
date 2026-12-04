@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "version": null,
+    "run_time": null,
+    "status": null
+  },
+  "parameters": {
+    "ligand_charge": null,
+    "model_charge": null,
+    "chain": [],
+    "remove_by_resname": [],
+    "replacement_type": null,
+    "model_name_after_repl": null
+  },
+  "shifts": [],
+  "thermodynamics": {
+    "energy_complex_1_h": null,
+    "energy_complex_2_h": null,
+    "ddg_kcal_mol": null,
+    "activity_ratio": null
+  }
+}

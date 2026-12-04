@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "version": null,
+    "run_time": null,
+    "status": null
+  },
+  "parameters": {
+    "ligand_charge": null,
+    "model_charge": null,
+    "chain": [],
+    "remove_by_resname": [],
+    "replacement_type": null,
+    "model_name_after_repl": null
+  },
+  "shifts": [
+    {
+      "atom": "CA",
+      "residue": "GLY",
+      "resid": 7,
+      "shift": 1.5
+    }
+  ],
+  "thermodynamics": {
+    "energy_complex_1_h": null,
+    "energy_complex_2_h": null,
+    "ddg_kcal_mol": 2.0,
+    "activity_ratio": 0.03
+  }
+}

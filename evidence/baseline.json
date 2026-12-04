@@ -1,0 +1,443 @@
+{
+  "python": "3.12.16",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "script_sha256": "164d90de73533d6811d05b2f3de644a4d5d8d072e3a246fd379fab4049cf9aa0",
+  "results": [
+    {
+      "id": "B01",
+      "scenario": "Режим --json",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json"
+      ],
+      "observation": "",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "da1a9bf937a2e6a4312b66ddf2b8f27cb65162efa5e243023f0705b7c187661c"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n",
+      "stderr": ""
+    },
+    {
+      "id": "B02",
+      "scenario": "Режим --csv",
+      "argv_flags": [
+        "--csv"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case_main.csv",
+        "case_shifts.csv"
+      ],
+      "observation": "",
+      "status": "PASS",
+      "sha256": {
+        "case_main.csv": "1d83d0ea2410051940861dbc57acff7ed0f8d29f12aa1159aeedfd190e97948b",
+        "case_shifts.csv": "b909082e73b791c191da06aa2a94b8e70d56ddb8fb8ee8a412313f063e2b36c5"
+      },
+      "stdout": "[+] Данные успешно сохранены в case_main.csv и case_shifts.csv\n",
+      "stderr": ""
+    },
+    {
+      "id": "B03",
+      "scenario": "Режим --json,--csv",
+      "argv_flags": [
+        "--json",
+        "--csv"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.v1.json",
+        "case.v1_main.csv",
+        "case.v1_shifts.csv"
+      ],
+      "observation": "",
+      "status": "PASS",
+      "sha256": {
+        "case.v1.json": "da1a9bf937a2e6a4312b66ddf2b8f27cb65162efa5e243023f0705b7c187661c",
+        "case.v1_main.csv": "1d83d0ea2410051940861dbc57acff7ed0f8d29f12aa1159aeedfd190e97948b",
+        "case.v1_shifts.csv": "b909082e73b791c191da06aa2a94b8e70d56ddb8fb8ee8a412313f063e2b36c5"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.v1.json\n[+] Данные успешно сохранены в case.v1_main.csv и case.v1_shifts.csv\n",
+      "stderr": ""
+    },
+    {
+      "id": "B04",
+      "scenario": "Эталон positive",
+      "argv_flags": [
+        "--json",
+        "--csv"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json",
+        "case_main.csv",
+        "case_shifts.csv"
+      ],
+      "observation": "",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "d0707ccabc59cfde2d80668c2c023bff11ebb93123ee25cfc543ba6daabce782",
+        "case_main.csv": "a4cad537815dd46be28c139caf9d80f8a3ae678393553eab7e6ff96c7077cb9a",
+        "case_shifts.csv": "e0154d015f0afb45537f1e628f581ba9ce96383a2dbd16fe8218fa1524a258a0"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n[+] Данные успешно сохранены в case_main.csv и case_shifts.csv\n",
+      "stderr": ""
+    },
+    {
+      "id": "B05",
+      "scenario": "Эталон zero",
+      "argv_flags": [
+        "--json",
+        "--csv"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json",
+        "case_main.csv",
+        "case_shifts.csv"
+      ],
+      "observation": "",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "5c3e62ff94810e3c2189ef5ca582b0f7e90374cc6dbf72aa6161a1b8148ab4ac",
+        "case_main.csv": "6a3852eb8f714a61c50c1eebb4d8f17f34b4413a7931f5abd56e4375ac9ca74e",
+        "case_shifts.csv": "cbe05cced02fff6eb4bb09d30e7f03dd06551d2b47f7ff037acd5e19637780c8"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n[+] Данные успешно сохранены в case_main.csv и case_shifts.csv\n",
+      "stderr": ""
+    },
+    {
+      "id": "B06",
+      "scenario": "Эталон empty",
+      "argv_flags": [
+        "--json",
+        "--csv"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json",
+        "case_main.csv",
+        "case_shifts.csv"
+      ],
+      "observation": "",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "0725f15b9a9dc8e1b7ccc6c7ca6fcf2a54b1857f7ece7e0a8eab251cc7f2dc85",
+        "case_main.csv": "2a44a8ec15e0c9a677d9d0bb8f7112598f245b5f53b7031475da0f1b641e6ea2",
+        "case_shifts.csv": "cbe05cced02fff6eb4bb09d30e7f03dd06551d2b47f7ff037acd5e19637780c8"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n[+] Данные успешно сохранены в case_main.csv и case_shifts.csv\n",
+      "stderr": ""
+    },
+    {
+      "id": "B07",
+      "scenario": "Формат не указан",
+      "argv_flags": [],
+      "expected_code": 2,
+      "actual_code": 2,
+      "files": [],
+      "observation": "",
+      "status": "PASS",
+      "sha256": {},
+      "stdout": "",
+      "stderr": "usage: brsccp_parser.py [-h] [--json] [--csv] log_file\nbrsccp_parser.py: error: Пожалуйста, укажите хотя бы один формат экспорта: --json или --csv\n"
+    },
+    {
+      "id": "B08",
+      "scenario": "Вход отсутствует",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [],
+      "observation": "D01",
+      "status": "PASS",
+      "sha256": {},
+      "stdout": "Ошибка: Входной файл <TEMP>/case.log не найден.\n",
+      "stderr": ""
+    },
+    {
+      "id": "B09",
+      "scenario": "Неверный UTF-8",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [],
+      "observation": "D01",
+      "status": "PASS",
+      "sha256": {},
+      "stdout": "Ошибка чтения файла <TEMP>/case.log: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte\n",
+      "stderr": ""
+    },
+    {
+      "id": "B10",
+      "scenario": "Экспоненциальная запись activity_ratio",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json"
+      ],
+      "observation": "D02",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "df6bd50e8e6779a18635d579893e085471b83c1e7eef33b7c81963233030682d"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n",
+      "stderr": ""
+    },
+    {
+      "id": "B11",
+      "scenario": "Экспоненциальная запись ddG",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json"
+      ],
+      "observation": "D02",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "0725f15b9a9dc8e1b7ccc6c7ca6fcf2a54b1857f7ece7e0a8eab251cc7f2dc85"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n",
+      "stderr": ""
+    },
+    {
+      "id": "B12",
+      "scenario": "Обратная подпись ddG",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json"
+      ],
+      "observation": "D03",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "571455a3cac4adc74e61ac569b3ee4eb5c1c1e23c8d839fe8d5ebd277c33367b"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n",
+      "stderr": ""
+    },
+    {
+      "id": "B13",
+      "scenario": "Повтор скалярного поля и статуса",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json"
+      ],
+      "observation": "D04",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "ad6b8dbe0ddc22e4071b136ac299ec8fa7d4c6e0fc25513c2415f197cb4fd948"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n",
+      "stderr": ""
+    },
+    {
+      "id": "B14",
+      "scenario": "Вертикальная черта внутри названия цепи",
+      "argv_flags": [
+        "--json",
+        "--csv"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json",
+        "case_main.csv",
+        "case_shifts.csv"
+      ],
+      "observation": "D05",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "5e4785ceb57c2ac0854db45800db32ba110f94e5c82efe97c686423e566f0b69",
+        "case_main.csv": "a34771f0763487acfb6662d2b65ce3c464d684ed106dce48a26a777c7f654a93",
+        "case_shifts.csv": "cbe05cced02fff6eb4bb09d30e7f03dd06551d2b47f7ff037acd5e19637780c8"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n[+] Данные успешно сохранены в case_main.csv и case_shifts.csv\n",
+      "stderr": ""
+    },
+    {
+      "id": "B15",
+      "scenario": "Существующий test_data.txt",
+      "argv_flags": [
+        "--json",
+        "--csv"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json",
+        "case_main.csv",
+        "case_shifts.csv"
+      ],
+      "observation": "",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "03425b7163473bcef2e4ebc4e0436500c0c1cd197e3ab877177ab03e2f93e2c9",
+        "case_main.csv": "ba2049dc15e61fde4b965f69e68d862dba03d0e7cb3e3f27094e65e149816379",
+        "case_shifts.csv": "a2d21b97a5e7c8fe6b717c1aac132314870cb7bfe284dab7340d640aebaced23"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n[+] Данные успешно сохранены в case_main.csv и case_shifts.csv\n",
+      "stderr": ""
+    },
+    {
+      "id": "B16",
+      "scenario": "Некорректное число ddG",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [],
+      "observation": "D01",
+      "status": "PASS",
+      "sha256": {},
+      "stdout": "could not convert string to float: '2..0'\n",
+      "stderr": ""
+    },
+    {
+      "id": "B17",
+      "scenario": "Явный плюс у ddG",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json"
+      ],
+      "observation": "D02",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "0725f15b9a9dc8e1b7ccc6c7ca6fcf2a54b1857f7ece7e0a8eab251cc7f2dc85"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n",
+      "stderr": ""
+    },
+    {
+      "id": "B18",
+      "scenario": "Неизвестный флаг",
+      "argv_flags": [
+        "--yaml"
+      ],
+      "expected_code": 2,
+      "actual_code": 2,
+      "files": [],
+      "observation": "",
+      "status": "PASS",
+      "sha256": {},
+      "stdout": "",
+      "stderr": "usage: brsccp_parser.py [-h] [--json] [--csv] log_file\nbrsccp_parser.py: error: unrecognized arguments: --yaml\n"
+    },
+    {
+      "id": "B19",
+      "scenario": "Публичные собственные символы старого модуля",
+      "status": "PASS",
+      "symbols": [
+        "BRSCCPParser",
+        "LogData",
+        "MetaData",
+        "Parameters",
+        "Shift",
+        "Thermodynamics",
+        "export_csv",
+        "export_json",
+        "main"
+      ],
+      "observation": ""
+    },
+    {
+      "id": "B20",
+      "scenario": "Параметр r_chain без собственного chain",
+      "argv_flags": [
+        "--json"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json"
+      ],
+      "observation": "D06",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "a6559bdb5cc63bf64da126c7c03f49d9e8c03020e8e2dae29ce1650882c87631"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n",
+      "stderr": ""
+    },
+    {
+      "id": "B21",
+      "scenario": "Нераспознанный текст",
+      "argv_flags": [
+        "--json",
+        "--csv"
+      ],
+      "expected_code": 0,
+      "actual_code": 0,
+      "files": [
+        "case.json",
+        "case_main.csv",
+        "case_shifts.csv"
+      ],
+      "observation": "D07",
+      "status": "PASS",
+      "sha256": {
+        "case.json": "0725f15b9a9dc8e1b7ccc6c7ca6fcf2a54b1857f7ece7e0a8eab251cc7f2dc85",
+        "case_main.csv": "2a44a8ec15e0c9a677d9d0bb8f7112598f245b5f53b7031475da0f1b641e6ea2",
+        "case_shifts.csv": "cbe05cced02fff6eb4bb09d30e7f03dd06551d2b47f7ff037acd5e19637780c8"
+      },
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n[+] Данные успешно сохранены в case_main.csv и case_shifts.csv\n",
+      "stderr": ""
+    },
+    {
+      "id": "B22",
+      "scenario": "Прежний выход при ошибке входа",
+      "actual_code": 0,
+      "files": [
+        "case.json"
+      ],
+      "status": "PASS",
+      "observation": "D08",
+      "stdout": "Ошибка: Входной файл <TEMP>/case.log не найден.\n"
+    },
+    {
+      "id": "B23",
+      "scenario": "Ошибка записи последней таблицы",
+      "actual_code": 1,
+      "files": [
+        "case.json",
+        "case.log",
+        "case_main.csv"
+      ],
+      "status": "PASS",
+      "observation": "D08",
+      "stdout": "[+] Данные успешно сохранены в <TEMP>/case.json\n"
+    }
+  ]
+}
