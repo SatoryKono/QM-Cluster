@@ -1,1 +1,2 @@
 ﻿req;scope;owner;reason;until;test
+REQ-STR-002;src/python/qm_cluster/_legacy.py;Сопровождающий Python;Единственная переходная реализация до W20;2026-12-31;W20 удалить модуль и запись
