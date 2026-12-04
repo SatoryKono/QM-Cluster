@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qm-cluster"
+version = "0.1.0"
+description = "BRSCCP log parser and v1 exchange files"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8", "jsonschema>=4", "build>=1"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["qm_cluster", "qm_cluster.*"]
