@@ -188,6 +188,25 @@ def run(library):
         ("A24", "Пустое целевое дерево", None, {"MISSING"}),
     ]
     rows = []
+    cases.extend(
+        [
+            (
+                "A31",
+                "R: direct Python process",
+                {
+                    RROOT
+                    + "interfaces_other.R": 'other <- function(x) system2("python", x)'
+                },
+                {"CROSS"},
+            ),
+            (
+                "A32",
+                "R: change of directory",
+                {RROOT + "domain_other.R": "domain_other <- function(x) setwd(x)"},
+                {"IO"},
+            ),
+        ]
+    )
     for key, label, updates, expect in cases:
         files = {} if updates is None else base | updates
         with tempfile.TemporaryDirectory() as path:
