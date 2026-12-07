@@ -12,6 +12,3 @@ class Gate(unittest.TestCase):
             self.assertFalse(
                 accepted({job: v for job, v in states.items() if job != key})
             )
-
-    def test_w38_ruleset_rejects_failed_check(self):
-        self.fail("Intentional failure for W38 ruleset acceptance (#44)")
